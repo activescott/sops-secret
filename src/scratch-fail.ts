@@ -1,1 +1,1 @@
-export const scratch: number = "not a number";
+export const scratch = "not a number"
